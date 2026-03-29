@@ -31,6 +31,8 @@ import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 import OIP from "./company/OIP.jpeg";
+import kiitlogo from "./kiit-logo.jpg";
+import KIIT_logo from "./KIIT_logo.svg";
 
 import project1 from "./projects/project1.png";
 import project2 from "./projects/project2.png";
@@ -90,4 +92,6 @@ export {
   youtube,
   linkedin,
   twitter,
+  kiitlogo,
+  KIIT_logo,
 };

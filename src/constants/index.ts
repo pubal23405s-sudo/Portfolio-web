@@ -37,6 +37,9 @@ import {
   twitter,
   github,
   OIP,
+  logo,
+  kiitlogo,
+  KIIT_logo,
 } from "../assets";
 
 // Navbar Links
@@ -144,7 +147,7 @@ export const EXPERIENCES1 = [
   {
     title: "Btech-Computer Science Engineering",
     company_name: "Kalinga Institute of Industrial Technology",
-    icon: OIP,
+    icon: kiitlogo,
     iconBg: "#383E56",
     date: "July 2023 - May 202",
     points: [
